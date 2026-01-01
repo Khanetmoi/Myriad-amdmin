@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Applicant Profile — Myriad Evo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="profile.css" />
+</head>
+<body>
+
+<header class="profile-header">
+  <button id="back">← Back</button>
+  <div>
+    <h1 id="name">Loading…</h1>
+    <p id="email"></p>
+  </div>
+  <span id="status" class="status"></span>
+</header>
+
+<main class="container">
+
+  <section class="card">
+    <h2>General Information</h2>
+    <div class="grid">
+      <div><strong>Phone</strong><span id="phone"></span></div>
+      <div><strong>Availability</strong><span id="availability"></span></div>
+      <div><strong>Background</strong><span id="background"></span></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Skills</h2>
+    <div class="skills" id="skills"></div>
+  </section>
+
+  <section class="card">
+    <h2>Motivation</h2>
+    <p id="motivation"></p>
+  </section>
+
+  <section class="card">
+    <h2>Links & Projects</h2>
+    <div class="links">
+      <a id="git" target="_blank">GitHub</a>
+      <a id="portfolio" target="_blank">Portfolio</a>
+    </div>
+    <p id="projects"></p>
+  </section>
+
+  <section class="card actions">
+    <h2>Decision</h2>
+    <div class="action-buttons">
+      <button data-status="accepted">Accept</button>
+      <button data-status="standby">Standby</button>
+      <button data-status="rejected">Reject</button>
+    </div>
+  </section>
+
+</main>
+
+<script type="module" src="profile.js"></script>
+</body>
+</html>

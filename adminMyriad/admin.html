@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Myriad Evo — Admin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+
+<header class="admin-header">
+  <div>
+    <h1>Applicants</h1>
+    <p>Myriad Evo recruitment dashboard</p>
+  </div>
+
+  <div class="header-actions">
+    <input id="search" type="search" placeholder="Search name or email…" />
+    <button id="logout">Logout</button>
+  </div>
+</header>
+
+<main class="container">
+
+  <div class="filters">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="in_review">In review</button>
+    <button data-filter="accepted">Accepted</button>
+    <button data-filter="standby">Standby</button>
+    <button data-filter="rejected">Rejected</button>
+  </div>
+
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Skills</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="applications"></tbody>
+    </table>
+  </div>
+
+  <p id="loading" class="loading">Loading applications…</p>
+
+</main>
+
+<script type="module" src="admin.js"></script>
+</body>
+</html>
